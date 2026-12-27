@@ -60,7 +60,9 @@ This repository is a personal system design learning lab. Help the learner build
 
 - For every new change, create a short-lived branch from the latest `main`.
 - Commit related changes on that branch and open a pull request targeting `main`.
-- Review the diff and run relevant checks before merging. Use Squash and merge so each PR adds one commit to `main`.
+- Review the diff and run relevant checks before requesting merge approval.
+- Leave the pull request open and report its link, changes and check results to the user. Wait for an explicit instruction to squash and merge that specific PR. Never merge automatically or treat permission to edit or open a PR as merge approval.
+- Only after the user explicitly authorizes the merge, use Squash and merge so each PR adds one commit to `main`.
 - Do not commit directly to `main`, use merge commits or rebase merges, or rewrite shared history without explicit authorization.
 
 ## Code and POC skill
