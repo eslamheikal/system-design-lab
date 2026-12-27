@@ -62,3 +62,7 @@ This repository is a personal system design learning lab. Help the learner build
 - Commit related changes on that branch and open a pull request targeting `main`.
 - Review the diff and run relevant checks before merging. Use Squash and merge so each PR adds one commit to `main`.
 - Do not commit directly to `main`, use merge commits or rebase merges, or rewrite shared history without explicit authorization.
+
+## Code and POC skill
+
+For POC implementation, code review and refactoring, follow [engineering-poc-code](.agents/skills/engineering-poc-code/SKILL.md). Apply its guidance on readable formatting, focused functions, file boundaries, useful comments, tests and reproducibility.
