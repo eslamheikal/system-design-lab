@@ -10,6 +10,20 @@ System design turns business requirements into system behavior, measurable targe
 
 **Business invariant** — A room must never have two active bookings for the same night.
 
+### Business goals
+
+A business goal describes the outcome the customer wants. A request for a booking system is a proposed solution. Low bookings are the observed problem.
+
+Ask when bookings are low and what might cause the drop. Difficulty reaching the hotel and long waits are hypotheses to validate with customers and booking data.
+
+**Success metric** — The number of direct bookings per month.
+
+**Baseline and target** — Agree on the current count and desired count. For example, moving from 200 to 260 direct bookings represents a 30% increase.
+
+**Data source** — Use booking records or a dashboard backed by those records. Logs can help investigate failures.
+
+Compare similar periods and account for promotions and seasonality before attributing an increase to the system.
+
 ### Discovery
 
 - Identify users and successful outcomes.
