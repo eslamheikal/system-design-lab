@@ -4,7 +4,11 @@ System design translates a business problem into a system with explicit behavior
 
 ## Requirements and discovery
 
-Functional requirements describe actions such as searching availability, booking and cancelling. Non-functional requirements describe qualities and constraints such as latency, availability and security. A business invariant can be stronger than a performance target. A room must never have two active bookings for the same night.
+**Functional requirements** describe what the system does, such as searching availability, booking and cancelling.
+
+**Non-functional requirements** describe quality targets and constraints, such as latency, availability and security.
+
+**Business invariant** — A room must never have two active bookings for the same night.
 
 Ask who uses the system, what constitutes success, which failures are unacceptable, and what existing integrations or deadlines constrain delivery. Clarify whether inventory is a specific room or a room type with pooled capacity. The design below assumes specific rooms.
 
