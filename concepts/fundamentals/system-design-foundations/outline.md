@@ -1,4 +1,4 @@
-# Day 1 — System Design Foundations Outline
+# System Design Foundations Outline
 
 Goal — Outline a complete design discussion for a hotel booking system. Keep each step at overview level and defer deeper topics to later lessons.
 
