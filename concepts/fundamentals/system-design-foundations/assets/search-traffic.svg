@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="250" viewBox="0 0 800 250" role="img" aria-labelledby="title desc">
+<title id="title">Illustrative search request rates</title>
+<desc id="desc">Average search rate is 1.16 requests per second. An assumed tenfold peak is 11.6 requests per second. Bars share a zero baseline.</desc>
+<rect width="800" height="250" rx="14" fill="#f8fafc"/>
+<g font-family="Arial, sans-serif" fill="#0f172a">
+<text x="24" y="32" font-size="19" font-weight="bold">Search traffic estimate</text>
+<text x="24" y="55" font-size="13" fill="#475569">Illustrative assumptions · requests per second</text>
+<text x="24" y="103" font-size="16">Average</text>
+<text x="24" y="157" font-size="16">Assumed peak</text>
+<rect x="180" y="79" width="51" height="30" rx="4" fill="#0284c7"/>
+<rect x="180" y="133" width="510" height="30" rx="4" fill="#15803d"/>
+<text x="240" y="100" font-size="15" font-weight="bold">1.16</text>
+<text x="700" y="154" font-size="15" font-weight="bold">11.6</text>
+<path d="M180 72 V182 H708" stroke="#64748b" fill="none"/>
+<g font-size="12" fill="#475569"><text x="176" y="199">0</text><text x="350" y="199">4</text><text x="526" y="199">8</text><text x="696" y="199">12</text></g>
+<text x="24" y="232" font-size="13" fill="#475569">100,000 searches/day; peak assumed to be 10× the daily average.</text>
+</g></svg>
