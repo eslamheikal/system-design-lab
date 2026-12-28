@@ -1,55 +1,44 @@
 # System Design Foundations
 
-System design turns business requirements into system behavior, measurable targets and architectural decisions. The hotel booking example below uses hypothetical numbers.
+A hotel wants to increase direct bookings and asks for an online booking system. Before designing it, we need to understand why bookings are low, what guests need and how the hotel will measure improvement.
 
 ## Requirements Discovery
 
-**Functional requirements** describe what the system does, such as searching availability, booking and cancelling.
-
-**Non-functional requirements** describe quality targets and constraints, such as latency, availability and security.
-
-**Business invariant** — A room must never have two active bookings for the same night.
-
 ### Business goals
 
-A business goal describes the outcome the customer wants. A request for a booking system is a proposed solution. Low bookings are the observed problem.
+A business goal describes the outcome the customer wants. The hotel wants more direct bookings. The proposed booking system is one possible way to achieve that goal.
 
-Ask when bookings are low and what might cause the drop. Difficulty reaching the hotel and long waits are hypotheses to validate with customers and booking data.
+Ask when bookings are low and what might prevent guests from booking. Long phone waits and difficulty reaching the hotel are hypotheses to check with customers and booking records.
 
-**Success metric** — The number of direct bookings per month.
+**Success metric** — Number of direct bookings per month.
 
-**Baseline and target** — Agree on the current count and desired count. For example, moving from 200 to 260 direct bookings represents a 30% increase.
+**Baseline and target** — For example, increase monthly direct bookings from 200 to 260, a 30% improvement.
 
-**Data source** — Use booking records or a dashboard backed by those records. Logs can help investigate failures.
+**Data source** — Booking records or a dashboard backed by those records. Logs can help investigate failures.
 
 Compare similar periods and account for promotions and seasonality before attributing an increase to the system.
 
-### Discovery
+### Functional requirements
 
-- Identify users and successful outcomes.
-- Clarify unacceptable failures, existing integrations and deadlines.
-- Confirm whether bookings reserve specific rooms or pooled room types.
+Functional requirements describe what the system does. Guests can search available rooms, create a booking and cancel it.
 
-This design assumes specific rooms.
+### Non-functional requirements
 
-### Measurable targets
+Non-functional requirements describe quality targets and constraints such as latency, availability and security.
 
-Example search target — 95% of successful requests complete within 300 ms over an agreed measurement window.
+**Example target** — 95% of successful search requests complete within 300 ms over an agreed measurement window. Agree on the measurement point and expected load. Track failures separately.
 
-Agree on the measurement point and expected load. Track failed requests separately.
+### Business rules
 
-### Discovery example
+A business rule defines a condition the booking process must respect. A room cannot have two active bookings for the same night.
 
-| Customer statement or question | What it clarifies |
-| --- | --- |
-| We want more direct bookings. | Business goal |
-| Guests can search, book and cancel. | Functional requirements |
-| Search should return within 300 ms at p95. | Proposed performance target |
-| A room cannot be booked twice for the same night. | Business rule |
-| Payments are handled by an existing provider. | Integration constraint |
-| Is payment processing included in the first release? | Open scope question |
+### Scope and constraints
 
-Agree on a baseline and target for the direct booking rate before using it as a success criterion. The statements above are hypothetical customer answers.
+- Confirm whether guests reserve specific rooms or pooled room types. This design assumes specific rooms.
+- Identify existing integrations and deadlines.
+- Clarify whether payment processing is included in the first release. The hotel may already use a payment provider.
+
+The hotel scenario and numbers are illustrative.
 
 ## Capacity estimation
 
