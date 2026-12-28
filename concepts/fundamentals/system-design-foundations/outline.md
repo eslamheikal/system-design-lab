@@ -43,13 +43,20 @@ Goal — Outline a complete design discussion for a hotel booking system. Keep e
 
 ## Session guide
 
-- Budget up to 7 core questions from this point, one per stage. Subtopics are covered in the worked example.
-- Show the current stage and remaining question budget before each question.
-- Give a short hint when needed. If the answer is still unclear, explain the main idea and move on.
-- Ask follow-up questions only if the learner requests more practice.
-- Keep the session to roughly 45–60 minutes as a planning target. Defer deeper topics.
-- Mark a stage complete after the learner explains its main idea or applies it in the scenario. Record gaps for later review.
+- Stay in the current stage until the learner demonstrates understanding in the scenario.
+- Cover the subtopics with short examples and focused questions, one at a time.
+- Show the current stage, subtopic and remaining subtopics before each question.
+- Use hints when needed. Keep questions relevant to the current stage and defer unrelated topics.
+- Review the learner's answers against the stage criteria before moving on.
+- Update the concept article with validated explanations and examples as learning progresses. Record remaining gaps in the outline.
 
-Progress note — The learner distinguished registered users from traffic and recognized that averages can hide peaks. Requirements Discovery is in progress. No stage is marked complete yet.
+## Requirements Discovery — Readiness criteria
+
+- Explain the business goal and how to measure success.
+- Distinguish functional requirements, non-functional requirements and business rules.
+- Clarify the scope and identify open questions.
+- Apply these distinctions to the hotel booking scenario and explain the questions to ask the customer.
+
+Progress note — The learner distinguished registered users from traffic and recognized that averages can hide peaks. Requirements Discovery is in progress. Readiness has not yet been demonstrated.
 
 [Concept article](README.md)
