@@ -1,7 +1,5 @@
 # System Design Foundations
 
-## Problem and motivation
-
 System design translates a business problem into a system with explicit behavior, measurable targets and defensible decisions. Begin with the user journey and constraints before choosing infrastructure. This article uses a hypothetical hotel booking service. All numbers are assumptions for teaching, not production measurements.
 
 ## Requirements and discovery
