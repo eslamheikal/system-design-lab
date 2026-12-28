@@ -4,8 +4,8 @@ Goal — Outline a complete design discussion for a hotel booking system. Keep e
 
 ## 1/7 — Requirements Discovery (current)
 
-- [ ] 1/6 Business Goals
-- [ ] 2/6 Functional Requirements
+- [x] 1/6 Business Goals
+- [ ] 2/6 Functional Requirements (current)
 - [ ] 3/6 Non-functional Requirements
 - [ ] 4/6 Business Rules
 - [ ] 5/6 Scope
@@ -57,6 +57,6 @@ Goal — Outline a complete design discussion for a hotel booking system. Keep e
 - Clarify the scope and identify open questions.
 - Apply these distinctions to the hotel booking scenario and explain the questions to ask the customer.
 
-Progress note — The learner distinguished registered users from traffic and recognized that averages can hide peaks. Requirements Discovery is in progress. Readiness has not yet been demonstrated.
+Progress note — The learner distinguished registered users from traffic, recognized that averages can hide peaks, and identified direct booking count as a success metric. Business Goals fundamentals are complete with guidance on baselines and seasonality. Functional Requirements is next.
 
 [Concept article](README.md)
