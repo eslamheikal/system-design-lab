@@ -16,7 +16,11 @@ Turn vague goals into measurable objectives. For example, propose that 95% of su
 
 Assume 100,000 searches per day. Dividing by 86,400 seconds gives approximately 1.16 searches per second on average. A hypothetical 10x peak is about 12 searches per second. User count alone cannot establish request rate. Measure peak arrival rate, request mix, payload sizes and database work per request before sizing resources.
 
+![Bar chart comparing an average of 1.16 searches per second with an assumed peak of 11.6](assets/search-traffic.svg)
+
 ## Architecture and data flow
+
+![Client requests pass through search and booking modules to PostgreSQL](assets/architecture.svg)
 
 Start with a modular monolith and PostgreSQL. Separate search and booking logic within the application. A search reads availability and returns candidate rooms. A booking validates dates and authorization, then inserts the reservation and its nightly allocations in one database transaction. Availability from search is advisory until the booking commits.
 
