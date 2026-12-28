@@ -1,7 +1,5 @@
 # System Design Foundations
 
-[Day 1 outline and progress](outline.md)
-
 System design turns business requirements into system behavior, measurable targets and architectural decisions. The hotel booking example below uses hypothetical numbers.
 
 ## Requirements Discovery
