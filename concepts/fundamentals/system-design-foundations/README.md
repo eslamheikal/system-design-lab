@@ -1,5 +1,7 @@
 # System Design Foundations
 
+![Hotel blueprint connected to booking interfaces, a calendar and a database](assets/system-design-cover.webp)
+
 A hotel wants to increase direct bookings and asks for an online booking system. Before designing it, we need to understand why bookings are low, what guests need and how the hotel will measure improvement.
 
 ## Requirements Discovery
