@@ -26,6 +26,19 @@ Example search target — 95% of successful requests complete within 300 ms over
 
 Agree on the measurement point and expected load. Track failed requests separately.
 
+### Discovery example
+
+| Customer statement or question | What it clarifies |
+| --- | --- |
+| We want more direct bookings. | Business goal |
+| Guests can search, book and cancel. | Functional requirements |
+| Search should return within 300 ms at p95. | Proposed performance target |
+| A room cannot be booked twice for the same night. | Business rule |
+| Payments are handled by an existing provider. | Integration constraint |
+| Is payment processing included in the first release? | Open scope question |
+
+Agree on a baseline and target for the direct booking rate before using it as a success criterion. The statements above are hypothetical customer answers.
+
 ## Capacity estimation
 
 **Average rate** — 100,000 searches per day / 86,400 seconds ≈ 1.16 searches/sec.
