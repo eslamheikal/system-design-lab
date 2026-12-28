@@ -2,7 +2,7 @@
 
 System design turns business requirements into system behavior, measurable targets and architectural decisions. The hotel booking example below uses hypothetical numbers.
 
-## Requirements and discovery
+## Requirements Discovery
 
 **Functional requirements** describe what the system does, such as searching availability, booking and cancelling.
 
